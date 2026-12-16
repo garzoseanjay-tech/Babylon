@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-# Babylon.py — protected build. Source is not included.
-#
-#   python3 Babylon.py                 run it (same arguments as before)
-#
 # Runs on CPython 3.8+ (Windows / macOS / Linux).
-# Keep info.py / lookup.py / devices.txt / combos.txt / proxies.txt next to
-# this file exactly like before.
+# Copyright (c) 2026 Dylan
+# All rights reserved.
+# Unauthorized redistribution is prohibited.
 
 import os
 import sys
